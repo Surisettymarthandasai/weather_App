@@ -1,0 +1,28 @@
+# Ignore sensitive configuration files
+config.js
+
+# Ignore API keys
+*.key
+.env
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore logs
+*.log
+npm-debug.log*
+
+# Ignore node_modules if you add npm packages later
+node_modules/
+
+# Ignore build files
+dist/
+build/

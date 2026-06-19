@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Particle Effects Canvas -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Weather Alerts Banner -->
+    <div id="alertBanner" class="alert-banner hidden"></div>
+
+    <div class="container">
+        <!-- Header with Theme Toggle -->
+        <div class="header">
+            <h1>🌍 Weather Globe</h1>
+            <button id="themeToggle" class="theme-toggle" title="Toggle Dark/Light Mode">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+
+        <!-- Search Section -->
+        <div class="search-section">
+            <div class="search-wrapper">
+                <input type="text" id="locationInput" placeholder="Search for a city..." autocomplete="off">
+                <div id="autocompleteList" class="autocomplete-list hidden"></div>
+            </div>
+            <button id="searchButton" class="search-btn">
+                <span>Search</span>
+                <span class="search-icon">🔍</span>
+            </button>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <div id="globeContainer"></div>
+            <div class="weather-info">
+                <h2 id="location"></h2>
+                <div class="temp-display">
+                    <p id="temperature" class="temperature"></p>
+                    <canvas id="weatherIcon" width="80" height="80"></canvas>
+                </div>
+                <p id="description" class="description"></p>
+                <div class="weather-details">
+                    <p id="humidity"></p>
+                    <p id="rain"></p>
+                    <p id="wind"></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5-Day Forecast Section -->
+        <div id="forecastSection" class="forecast-section hidden">
+            <h3>5-Day Forecast</h3>
+            <div id="forecastCards" class="forecast-cards"></div>
+        </div>
+
+        <!-- City Comparison Section -->
+        <div class="comparison-section">
+            <h3>Compare Cities</h3>
+            <div class="comparison-wrapper">
+                <div class="comparison-input">
+                    <input type="text" id="compareInput" placeholder="Enter another city to compare">
+                    <button id="compareButton" class="compare-btn">Compare</button>
+                </div>
+                <div id="comparisonResult" class="comparison-result hidden"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Load Three.js before our script -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
